@@ -60,7 +60,7 @@
 
 输入：可选的 feature 目录和交付说明。
 
-作用：在用户确认验证结果后，更新 `CHANGELOG.md` 和 `specs/roadmap.md`，准备当前 phase 的提交或合并。没有输入时定位当前待收尾 feature。提交、合并和删除分支前仍请求确认。
+作用：在用户确认验证结果后，更新 `CHANGELOG.md` 和 `specs/roadmap.md`，没有输入时定位当前待收尾 feature。逐项确认后执行适用的本地 Git 操作，包括提交、切换到主分支、合并 feature 分支，以及删除已合并的本地 feature 分支。
 
 ## `replan`
 

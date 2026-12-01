@@ -463,7 +463,7 @@ specs/roadmap.md
 /sdd:finish specs/2026-11-20-markdown-export
 ```
 
-MiniSpec 会更新 `CHANGELOG.md` 和 `specs/roadmap.md`。提交、合并和删除分支前仍会请求确认。
+MiniSpec 会更新 `CHANGELOG.md` 和 `specs/roadmap.md`。每项 Git 操作会在你确认后执行，包括提交、切换到主分支、合并 feature 分支和删除已合并的本地 feature 分支。
 
 ### Replanning
 

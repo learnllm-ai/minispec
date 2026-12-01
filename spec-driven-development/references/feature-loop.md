@@ -63,7 +63,7 @@ specs/YYYY-MM-DD-feature-name/
 1. 根据当前 feature 分支的 Git 提交记录创建或更新 `CHANGELOG.md`。最新日期在前；每个提交一条简短 bullet；遵循项目已有格式。
 2. 在 `specs/roadmap.md` 中把已交付 phase 标为 `✅`。
 3. 检查规格、实现、验证报告和 changelog 是否一致。
-4. 提交、切回主分支、合并和删除 feature 分支仅在用户任务授权交付且仓库惯例允许时执行；否则报告待执行的收尾操作。不要自行改写或丢弃用户已有改动。
+4. 按仓库惯例安排提交、切换到主分支、合并 feature 分支和删除已合并的本地 feature 分支。每项操作执行前分别取得用户确认。不要自行改写或丢弃用户已有改动。
 
 ## 6. Replanning
 

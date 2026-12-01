@@ -113,7 +113,14 @@ def manual_stage_skill_content(source: Path) -> str:
         frontmatter = f"{frontmatter}\n{MANUAL_ONLY_FIELD}"
     if USER_INVOCABLE_FIELD not in frontmatter:
         frontmatter = f"{frontmatter}\n{USER_INVOCABLE_FIELD}"
-    return f"---\n{frontmatter}\n---{parts[2]}"
+    skill_location = (
+        f"先读取配套的 [核心 SKILL.md](../{SKILL_NAME}/SKILL.md)。"
+        "以本命令的 SKILL.md 所在目录为基准解析链接，"
+        "向上一层进入同一安装位置的 skills 目录。"
+        "后续的 references/ 路径以核心 SKILL.md 所在目录为基准。"
+    )
+    heading, separator, instructions = parts[2].lstrip("\n").partition("\n\n")
+    return f"---\n{frontmatter}\n---\n\n{heading}\n\n{skill_location}{separator}{instructions}"
 
 
 def claude_root(scope: str, project: Path | None) -> Path:
